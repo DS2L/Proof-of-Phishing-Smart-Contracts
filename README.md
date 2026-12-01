@@ -1,6 +1,6 @@
 # Overview
 
-This repository contains verification snapshots for **phishing contracts** that were observed performing **phishing attacks against crypto wallet users**.  
+This repository contains verification snapshots for **phishing contracts** that were observed performing **simulation phishing attacks against crypto wallet users**.  
 Each phishing contract has its own folder under `Ethereum_unlabelled_phishing_contracts/`, named by the contract address. Inside each contract folder, there is a `tx_history` file which documents our testing result of phishing contracts.
 
 ---
@@ -86,3 +86,17 @@ Our verification involved analyzing:
 3. Behavioral patterns such as mass airdrops, malicious transfers, or repeated phishing-linked transactions.
 These verifications are to ensure all identified contracts are indeed phishing-related.
 
+## License
+
+This dataset is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt these data for any purpose, provided appropriate credit is given.
+
+Please cite this dataset as:
+
+@article{wang2026blockchain,
+  title={Blockchain Transaction Simulation Phishing},
+  author={Wang, Xiaocan and Guan, Shixuan and Yang, Tong and Luo, Xiapu and Duan, Yue and Li, Kai},
+  journal={arXiv preprint arXiv:2607.28747},
+  year={2026}
+}
