@@ -93,10 +93,11 @@ This dataset is licensed under the Creative Commons Attribution 4.0 Internationa
 You are free to share and adapt these data for any purpose, provided appropriate credit is given.
 
 Please cite this dataset as:
-
+```
 @article{wang2026blockchain,
   title={Blockchain Transaction Simulation Phishing},
   author={Wang, Xiaocan and Guan, Shixuan and Yang, Tong and Luo, Xiapu and Duan, Yue and Li, Kai},
   journal={arXiv preprint arXiv:2607.28747},
   year={2026}
 }
+```
